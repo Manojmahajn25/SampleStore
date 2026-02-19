@@ -1,0 +1,9 @@
+environments:
+  - name: dev
+    endpoints:
+      production:
+        url: https://petstore.swagger.io/v2
+  - name: prod
+    endpoints:
+      production:
+        url: https://petstore.swagger.io/v2
